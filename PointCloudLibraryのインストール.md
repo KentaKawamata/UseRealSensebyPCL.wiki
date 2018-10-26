@@ -1,3 +1,15 @@
+## 想定される環境
+
+|||
+|:--:|:--:|
+|OS|Ubuntu 16.04.5|
+|kernel| linux-kerbel 4.15|
+|コンパイラ|gcc 5.4|
+|nvidia-driver|nvidia-driver 396|
+|CUDA|CUDA9.2|
+|OpenCV|OpenCV3.4.2 + OpenCV_contrib|
+|CMake| Cmake-3.12.3|
+
 ## 依存パッケージのインストール
 
 注：OpenCVはインストール済みと仮定
@@ -52,4 +64,8 @@ ccmakeの画面にてWITH_CUDAをONにし，configure
 $ make -jn
 $ sudo make install
 ```
+
+## 参考
+
+http://www.pointclouds.org/documentation/tutorials/compiling_pcl_posix.php
 
