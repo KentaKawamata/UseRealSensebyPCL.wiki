@@ -3,7 +3,7 @@
 |||
 |:--:|:--:|
 |OS|Ubuntu 16.04.5|
-|kernel| linux-kerbel 4.15|
+|kernel| linux-kernel 4.15|
 |コンパイラ|gcc 5.4|
 |nvidia-driver|nvidia-driver 396|
 |CUDA|CUDA9.2|
