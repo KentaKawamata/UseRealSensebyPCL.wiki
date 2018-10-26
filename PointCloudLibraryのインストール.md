@@ -8,7 +8,7 @@
 |nvidia-driver|nvidia-driver 396|
 |CUDA|CUDA9.2|
 |OpenCV|OpenCV3.4.2 + OpenCV_contrib|
-|CMake| Cmake-3.12.3|
+|CMake| CMake-3.12.3|
 
 ## 依存パッケージのインストール
 
